@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="music.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Nata+Sans:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <title>Document</title>
+</head>
+<body>
+  <div class="content">
+    <div class="top-bar">
+      <span class="material-symbols-rounded">expand_more</span>
+      <span>Now Playing</span>
+      <span class="material-symbols-rounded">more_horiz</span>
+    </div>
+    <div class="image-wrapper">
+      <div class="music-image">
+        <img src="images/img1.jpg">
+      </div>
+    </div>
+    <div class="music-titles">
+      <p class="name">On & On </p>
+      <p class="artist">Cartoon</p>
+    </div>
+    <div class="progress-details">
+      <div class="progress-bar">
+        <span></span>
+      </div>
+      <div class="time">
+        <span class="current">0:00</span>
+        <span class="final">3:28</span>
+      </div>
+    </div>
+    <div class="control-btn">
+      <span class="material-symbols-rounded" id="repeat">repeat</span>
+      <span class="material-symbols-rounded" id="prev">skip_previous</span>
+      <div class="play-pause">
+        <span class="material-symbols-rounded" id="play"> play_arrow</span>
+      </div>
+      <span class="material-symbols-rounded" id="next">skip_next</span>
+      <span class="material-symbols-rounded" id="shuffle">shuffle</span>
+    </div>
+  </div>
+
+  <audio src="music/music1.mp3" class="main-song"></audio>
+
+  <script src="musicplaylist.js"></script>
+  <script src="music.js"></script>
+</body>
+</html>
